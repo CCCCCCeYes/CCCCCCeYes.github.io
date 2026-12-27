@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN" data-theme="light" data-reading="off"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>用 Hexo 和 GitHub Pages 搭建个人博客 · CCCCCCeYes</title><meta name="author" content="Flair"><meta name="description" content="从检查 Git 和 Node.js 版本，到用 Hexo 写文章、本地预览和发布，整理了一份常用命令与缩写清单。"><link rel="canonical" href="https://cccccceyes.github.io/2022/09/09/With-Hexo-and-Github-to-contruct-your-station/"><link rel="alternate" type="application/rss+xml" title="Flair" href="/feed.xml"><link rel="icon" href="/flair/favicon.ico"><script src="/flair/init.js"></script><link rel="stylesheet" href="/flair/butterfly/index.css"><link rel="stylesheet" href="/flair/katex/katex.min.css"><link rel="stylesheet" href="/flair/notes.css"><link rel="stylesheet" href="/flair/player.css"><script defer src="/flair/player.js"></script><script defer src="/flair/notes.js"></script></head><body class="semantic-longform single"><header id="page-header" class="compact"><nav aria-label="主导航" id="nav"><div class="nav-links"><a href="/" >首页</a><a href="/archives/" >归档</a><a href="/about/" >关于</a></div><div class="actions"><div id="music"></div><button type="button" class="mode" id="moon" aria-pressed="false" aria-label="夜间模式"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 13.35A9 9 0 0 1 10.65 3.3 9 9 0 1 0 20.7 13.35Z"/></svg><span class="mode-tip" aria-hidden="true">夜间模式</span></button><button type="button" class="mode" id="book" aria-pressed="false" aria-label="阅读辅助模式"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 3.8 2 5v14c3-1.3 7-1 10 1 3-2 7-2.3 10-1V5c-3-1.2-7-1-10 1v14"/></svg><span class="mode-tip" aria-hidden="true">阅读辅助模式</span></button></div></nav></header><main class="layout inner"><article class="sheet"><a class="back" href="/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>全部文章</a><h1>用 <span class="noun technical-term">Hexo</span> 和 <span class="noun technical-term">GitHub Pages</span> 搭建<span class="noun">个人</span><span class="noun">博客</span></h1><div class="article-meta-wrap"><time datetime="2022-09-09"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM7 3v4m10-4v4M3 10h18"/></svg>2022-09-09</time><span><span class="noun">工具</span></span><span>1 分钟阅读</span></div><div class="prose"><h2>Install and inspect <span class="noun technical-term">Git</span>, <span class="noun technical-term">Node.js</span> and <span class="noun technical-term">hexo</span></h2>
+<pre><code class="language-bash">git --version
+node -v
+npm -v
+npm install hexo-cli -g
+hexo -v
+</code></pre>
+<h2>The familiar <span class="noun">command</span> in <span class="noun technical-term">hexo</span></h2>
+<p>首先 cd 到 <span class="noun technical-term">hexo</span> 的<span class="noun technical-term">安装目录</span>，最好是用 <span class="noun technical-term">git bash</span> 运行以下<span class="noun technical-term">命令</span></p>
+<pre><code class="language-bash">一、常见命令:
+hexo new “postName” #新建文章
+hexo new page “pageName” #新建页面
+hexo generate #生成静态页面至public目录
+hexo server #开启预览访问端口（默认端口4000，'ctrl + c’关闭server）
+hexo deploy #部署到GitHub
+hexo help # 查看帮助
+hexo version #查看Hexo的版本
+二、缩写：
+hexo n == hexo new
+hexo g == hexo generate
+hexo s == hexo server
+hexo d == hexo deploy
+三、组合命令：
+hexo s -g #生成并本地预览
+hexo d -g #生成并上传
+</code></pre>
+<h2><span class="noun">Reference</span></h2>
+<ul>
+<li><a href="https://www.laijiahao.cn/posts/e6d4be14/#%E5%AE%89%E8%A3%85hexo%E5%92%8C%E5%88%9D%E5%A7%8B%E5%8C%96%E5%8D%9A%E5%AE%A2">【<span class="noun">基础</span>篇】<span class="noun technical-term">hexo</span><span class="noun">博客</span>搭建<span class="noun">教程</span> | <span class="noun">Huanhao</span>’s <span class="noun">blog</span> (laijiahao.cn)</a></li>
+<li><a href="https://www.laijiahao.cn/posts/5480e6de/#%E5%85%B6%E4%BB%96%E9%AB%98%E7%BA%A7%E8%AF%AD%E6%B3%95">【<span class="noun technical-term">hexo</span><span class="noun">博客</span><span class="noun">进阶</span>】1.<span class="noun technical-term">Markdown</span><span class="noun technical-term">语法</span> | <span class="noun">Huanhao</span>’s <span class="noun">blog</span> (laijiahao.cn)</a></li>
+<li><a href="https://markdown.com.cn/basic-syntax/"><span class="noun technical-term">Markdown</span> 基本<span class="noun technical-term">语法</span> | <span class="noun technical-term">Markdown</span> <span class="noun">官方</span><span class="noun">教程</span></a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/385525053"><span class="noun technical-term">hexo</span><span class="noun">博客</span>换<span class="noun technical-term">主题</span> - <span class="noun">知乎</span> (zhihu.com)</a></li>
+</ul>
+</div><div class="next"><a href="/2022/09/11/Install-package-control-and-emmet-in-sublime-text3/">上一篇　在 <span class="noun technical-term">Sublime Text 3</span> 中安装 <span class="noun technical-term">Package Control</span> 和 <span class="noun technical-term">Emmet</span> <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></article></main><footer id="footer"><div id="footer-wrap">© 2022–2026 Flair <span>·</span> <a href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a> <span>·</span> <a href="/feed.xml"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a15 15 0 0 1 15 15M4 11a9 9 0 0 1 9 9M6 19a1 1 0 1 1-2 0 1 1 0 0 1 2 0"/></svg> RSS</a></div></footer></body></html>
